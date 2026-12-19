@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7FAF7"/>
+      <stop offset="100%" stop-color="#E3F2E5"/>
+    </linearGradient>
+    <radialGradient id="puri" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FAD48B"/>
+      <stop offset="65%" stop-color="#D9913B"/>
+      <stop offset="100%" stop-color="#A8641C"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#1A1A1A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <!-- Eco Areca Plate -->
+  <ellipse cx="195" cy="160" rx="158" ry="104" fill="#E8D8B9" filter="url(#sh)"/>
+  <ellipse cx="195" cy="158" rx="142" ry="90" fill="#F4E8D1" stroke="#D5BF97" stroke-width="2"/>
+
+  <!-- Green Mint Pani Cup -->
+  <g filter="url(#sh)">
+    <circle cx="290" cy="116" r="34" fill="#B75B38"/>
+    <circle cx="290" cy="116" r="28" fill="#2E9D44"/>
+    <circle cx="282" cy="108" r="5" fill="#A8D5A2" opacity="0.65"/>
+    <path d="M294 114 C300 104 310 108 302 118 Z" fill="#1B5E20"/>
+  </g>
+  <!-- Tamarind Sweet Pani Cup -->
+  <g filter="url(#sh)">
+    <circle cx="292" cy="196" r="32" fill="#B75B38"/>
+    <circle cx="292" cy="196" r="26" fill="#7D3217"/>
+    <circle cx="284" cy="190" r="4" fill="#D98A5F" opacity="0.6"/>
+  </g>
+
+  <!-- 6 Crispy Stuffed Puris -->
+  <g filter="url(#sh)">
+    <g transform="translate(108,120)">
+      <circle r="28" fill="url(#puri)"/>
+      <ellipse cx="0" cy="-3" rx="14" ry="11" fill="#5D3A1A"/>
+      <circle cx="-4" cy="-4" r="5" fill="#F4D03F"/>
+      <circle cx="5" cy="-1" r="4" fill="#9B59B6" opacity="0.8"/>
+      <circle cx="2" cy="-7" r="3" fill="#4CAF50"/>
+    </g>
+    <g transform="translate(174,106)">
+      <circle r="28" fill="url(#puri)"/>
+      <ellipse cx="0" cy="-3" rx="14" ry="11" fill="#5D3A1A"/>
+      <circle cx="-3" cy="-2" r="5" fill="#F4D03F"/>
+      <circle cx="5" cy="-6" r="4" fill="#4CAF50"/>
+      <circle cx="3" cy="2" r="3.5" fill="#E74C3C"/>
+    </g>
+    <g transform="translate(226,142)">
+      <circle r="28" fill="url(#puri)"/>
+      <ellipse cx="0" cy="-3" rx="14" ry="11" fill="#5D3A1A"/>
+      <circle cx="-4" cy="-4" r="5" fill="#F4D03F"/>
+      <circle cx="4" cy="-2" r="4" fill="#4CAF50"/>
+    </g>
+    <g transform="translate(106,184)">
+      <circle r="28" fill="url(#puri)"/>
+      <ellipse cx="0" cy="-3" rx="14" ry="11" fill="#5D3A1A"/>
+      <circle cx="-3" cy="-3" r="5" fill="#F4D03F"/>
+      <circle cx="5" cy="-4" r="3.5" fill="#E67E22"/>
+    </g>
+    <g transform="translate(168,172)">
+      <circle r="29" fill="url(#puri)"/>
+      <ellipse cx="0" cy="-3" rx="15" ry="11" fill="#5D3A1A"/>
+      <circle cx="-4" cy="-2" r="5.5" fill="#F4D03F"/>
+      <circle cx="5" cy="-6" r="4" fill="#4CAF50"/>
+      <circle cx="4" cy="2" r="3" fill="#F1C40F"/>
+    </g>
+    <g transform="translate(216,208)">
+      <circle r="27" fill="url(#puri)"/>
+      <ellipse cx="0" cy="-3" rx="13" ry="10" fill="#5D3A1A"/>
+      <circle cx="-2" cy="-3" r="5" fill="#F4D03F"/>
+      <circle cx="4" cy="-5" r="3.5" fill="#4CAF50"/>
+    </g>
+  </g>
+</svg>

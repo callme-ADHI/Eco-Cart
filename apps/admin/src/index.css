@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Poppins", "Inter", system-ui, sans-serif;
+  --color-eco-primary: #1F7A3D;
+  --color-eco-secondary: #4CAF50;
+  --color-eco-mint: #A8D5A2;
+  --color-eco-bg: #F7FAF7;
+  --color-eco-dark: #1A1A1A;
+  --color-eco-muted: #5F6F65;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, .font-display {
+  font-family: "Poppins", "Inter", system-ui, sans-serif;
+}
